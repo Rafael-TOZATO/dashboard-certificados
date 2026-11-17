@@ -19,13 +19,9 @@
 
 Repositório técnico e executivo focado na consolidação, estruturação e análise de métricas de desenvolvimento profissional, capacitação em tecnologias emergentes, conformidade e governança estratégica.
 
----
-
 ## Visão Geral do Projeto
 
 Este projeto consiste no desenvolvimento de um dashboard analítico estruturado para o monitoramento de trilhas de conhecimento e certificações. A ferramenta consolida dados de capacitação técnica, alinhando o desenvolvimento de competências aos padrões de exigência de mercado e às diretrizes da Governança 4.0.
-
----
 
 ## Indicadores Consolidados
 
@@ -35,8 +31,6 @@ Este projeto consiste no desenvolvimento de um dashboard analítico estruturado 
 | Grupos Técnicos | 4 |
 | Carga Horária Total | 760h |
 | Conformidade Geral | 100% |
-
----
 
 ## Distribuição por Grupo Técnico
 
@@ -48,21 +42,15 @@ Este projeto consiste no desenvolvimento de um dashboard analítico estruturado 
 | Garantia da Qualidade & IA | 4 | 185h |
 | **Total** | **18** | **760h** |
 
----
-
 ## Parceria Técnica IBM
 
 Certificação complementar cursada em parceria com a IBM, via DIO:
 - Bootcamp Nível Empresarial para Desenvolvedores com IBM Bob (IA)
 - IBM Bob Avançado: MCP, Custom Modes e Personalização
 
----
-
 ## Metodologia de Aprendizagem
 
 Trilha conduzida de forma autodidata, com resolução autônoma de desafios técnicos de infraestrutura: instalação e configuração de controle de versão (Git), ajuste de permissões de sistema para publicação de documentação, e troubleshooting de bloqueios de licenciamento e publicação em ambientes como Power BI Service.
-
----
 
 ## Objetivos Estratégicos
 
@@ -70,13 +58,9 @@ Trilha conduzida de forma autodidata, com resolução autônoma de desafios téc
 - **Compliance e Alinhamento Estratégico:** Garantia de conformidade técnica e capacitação alinhada aos requisitos corporativos e de auditoria.
 - **Visibilidade Analítica:** Consolidação de indicadores de desempenho técnico por meio de relatórios executivos.
 
----
-
 ## Arquivos do Projeto
 
 - [`Rafael_Ornelas_Tozato_Portfolio_Certificacoes_Engenharia_4_0.pdf`](./Rafael_Ornelas_Tozato_Portfolio_Certificacoes_Engenharia_4_0.pdf) — dashboard executivo completo (versão de leitura).
-
----
 
 ## Tecnologias Utilizadas
 
@@ -84,22 +68,25 @@ Trilha conduzida de forma autodidata, com resolução autônoma de desafios téc
 - Node.js / geração de apresentação técnica
 - Power BI (modelagem de dados e DAX, em projetos correlatos)
 
----
-
 ## Autor
 
 **Rafael Ornelas Tozato**
 
 Engenharia Química | Garantia da Qualidade | Governança 4.0
-
----
  
-## 📬 Contatos
+## 📬 CONTATOS E PERFIS
 
-- 💼 **LinkedIn:** [rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
-- 🐙 **GitHub:** [Rafael-TOZATO](https://github.com/Rafael-TOZATO)
-- ✍️ **Medium:** [@ornelas.tozato](https://medium.com/@ornelas.tozato)
-- 🌐 **Portfólio PWA (Dev Hub):** [tozato-dev-hub.vercel.app](https://tozato-dev-hub.vercel.app)
-- 🌐 **H-Folio:** [h-folio-psi.vercel.app](https://h-folio-psi.vercel.app)
-- 🚀 **Aurora BI (Lovable):** [aurora-bi-dio.lovable.app](https://aurora-bi-dio.lovable.app)
-- 📜 **Microsoft Learn:** [Transcript](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209/transcript/dzo2wizrzkx2853)
+💻 **PROJETOS E PORTFÓLIOS**
+* Ecossistema de Aplicativos: [tozato-ai-core.vercel.app](https://tozato-ai-core.vercel.app)
+* H-Folio Professional: [h-folio-I0.vercel.app](https://h-folio-I0.vercel.app)
+
+🐙 **CÓDIGOS E REPOSITÓRIOS**
+* GitHub: [github.com/Rafael-TOZATO](https://github.com/Rafael-TOZATO)
+
+✍️ **ARTIGOS E PUBLICAÇÕES**
+* Medium: [medium.com/@ornelas.tozato](https://medium.com/@ornelas.tozato)
+* Comunidade DEV: [dev.to/rafaeltozato](https://dev.to/rafaeltozato)
+
+💼 **CONTATO**
+* LinkedIn: [linkedin.com/in/rafaeltozato81](https://www.linkedin.com/in/rafaeltozato81)
+* E-mail: ornelas.tozato@gmail.com
