@@ -1,13 +1,12 @@
 <p align="center">
-  <img src="Engenharia4.0-Banner.png" alt="Engenharia 4.0 Banner" width="100%">
+  <img src="engenharia4-0-banner.gif" alt="Banner Engenharia 4.0 - Rafael Tozato" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
+  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-d97706?style=flat-square" alt="Indústria 4.0">
+  <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python, IA & Dados">
+  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-6d28d9?style=flat-square" alt="Lean Six Sigma Green Belt">
+  <img src="https://img.shields.io/badge/Certifica%C3%A7%C3%B5es-18%20Oficiais-0284c7?style=flat-square" alt="18 Certificações Oficiais">
 </p>
 
 # Dashboard de Certificações e Capacitações Profissionais
