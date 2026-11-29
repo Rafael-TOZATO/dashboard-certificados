@@ -3,26 +3,28 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-d97706?style=flat-square" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python, IA & Dados">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-6d28d9?style=flat-square" alt="Lean Six Sigma Green Belt">
-  <img src="https://img.shields.io/badge/Certifica%C3%A7%C3%B5es-18%20Oficiais-0284c7?style=flat-square" alt="18 Certificações Oficiais">
+  <img src="https://img.shields.io/badge/Python-Dados%20%26%20IA-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Node.js-Apresenta%C3%A7%C3%A3o-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Power%20BI-Analytics%20%26%20DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
+</p>
+
+<p align="center">
+  <a href="Dashboard_Portfolio_Certificacoes_Engenharia_4_0_Rafael_Ornelas_Tozato_2026.pdf">
+    <img src="https://img.shields.io/badge/Certificado%20%26%20Dashboard-Abrir%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Dashboard e Certificações em PDF">
+  </a>
 </p>
 
 # Dashboard de Certificações e Capacitações Profissionais
 
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
-
 Repositório técnico e executivo focado na consolidação, estruturação e análise de métricas de desenvolvimento profissional, capacitação em tecnologias emergentes, conformidade e governança estratégica.
 
-## Visão Geral do Projeto
+## 📌 Visão Geral do Projeto
 
 Este projeto consiste no desenvolvimento de um dashboard analítico estruturado para o monitoramento de trilhas de conhecimento e certificações. A ferramenta consolida dados de capacitação técnica, alinhando o desenvolvimento de competências aos padrões de exigência de mercado e às diretrizes da Governança 4.0.
 
-## Indicadores Consolidados
+## 📊 Indicadores Consolidados
 
 | Indicador | Resultado |
 |---|---:|
@@ -31,7 +33,7 @@ Este projeto consiste no desenvolvimento de um dashboard analítico estruturado 
 | Carga Horária Total | 760h |
 | Conformidade Geral | 100% |
 
-## Distribuição por Grupo Técnico
+## 🗂️ Distribuição por Grupo Técnico
 
 | Grupo Técnico | Certificados | Carga Horária |
 |---|---:|---:|
@@ -41,33 +43,38 @@ Este projeto consiste no desenvolvimento de um dashboard analítico estruturado 
 | Garantia da Qualidade & IA | 4 | 185h |
 | **Total** | **18** | **760h** |
 
-## Parceria Técnica IBM
+## 🤝 Parceria Técnica IBM
 
 Certificação complementar cursada em parceria com a IBM, via DIO:
 - Bootcamp Nível Empresarial para Desenvolvedores com IBM Bob (IA)
 - IBM Bob Avançado: MCP, Custom Modes e Personalização
 
-## Metodologia de Aprendizagem
+## 🧠 Metodologia de Aprendizagem
 
 Trilha conduzida de forma autodidata, com resolução autônoma de desafios técnicos de infraestrutura: instalação e configuração de controle de versão (Git), ajuste de permissões de sistema para publicação de documentação, e troubleshooting de bloqueios de licenciamento e publicação em ambientes como Power BI Service.
 
-## Objetivos Estratégicos
+## 🎯 Objetivos Estratégicos
 
 - **Gestão de Competências:** Monitoramento dinâmico do avanço em tecnologias emergentes, automação e Inteligência Artificial.
 - **Compliance e Alinhamento Estratégico:** Garantia de conformidade técnica e capacitação alinhada aos requisitos corporativos e de auditoria.
 - **Visibilidade Analítica:** Consolidação de indicadores de desempenho técnico por meio de relatórios executivos.
 
-## Arquivos do Projeto
+## 📁 Arquivos do Projeto
 
-- [`Rafael_Ornelas_Tozato_Portfolio_Certificacoes_Engenharia_4_0.pdf`](./Rafael_Ornelas_Tozato_Portfolio_Certificacoes_Engenharia_4_0.pdf) — dashboard executivo completo (versão de leitura).
+- [`Dashboard_Portfolio_Certificacoes_Engenharia_4_0_Rafael_Ornelas_Tozato_2026.pdf`](./Dashboard_Portfolio_Certificacoes_Engenharia_4_0_Rafael_Ornelas_Tozato_2026.pdf) — dashboard executivo completo (versão de leitura).
 
-## Tecnologias Utilizadas
+## 🛠️ Tecnologias Utilizadas
 
 - Python (estruturação e visualização de dados)
 - Node.js / geração de apresentação técnica
 - Power BI (modelagem de dados e DAX, em projetos correlatos)
 
-## Autor
+---
+
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -93,3 +100,4 @@ Trilha conduzida de forma autodidata, com resolução autônoma de desafios téc
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
